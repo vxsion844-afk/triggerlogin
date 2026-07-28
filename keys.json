@@ -1,29 +1,24 @@
 {
-  "version": "1.0",
-  "last_updated": "2026-01-28",
+  "system": "NexTrigger",
+  "version": "2.0",
+  "last_updated": "2026-07-28 02:14:28",
+  "total_keys": 1,
   "keys": [
     {
-      "key": "TRIGGER-ABCD-1234-WXYZ",
-      "username": "JohnDoe",
-      "expiry": "2026-12-31",
-      "plan": "premium",
-      "hwid": "HWID-12345"
-    },
-    {
-      "key": "TRIGGER-EFGH-5678-UVWX",
-      "username": "JaneSmith",
-      "expiry": "2026-06-30",
+      "key": "NEX-0NER-4FEX-3Y9R-FKKP",
+      "username": "Mezzo",
+      "created": "2026-07-28 02:14:28",
+      "expiry": "2026-08-27",
       "plan": "standard",
-      "hwid": "HWID-67890"
-    },
-    {
-      "key": "TRIGGER-IJKL-9012-YZAB",
-      "username": "ProGamer",
-      "expiry": "2026-09-15",
-      "plan": "premium",
-      "hwid": "HWID-54321"
+      "hwid": "8D04A904214B9F73",
+      "hwid_locked": true,
+      "activated": false,
+      "activation_date": null,
+      "last_used": null,
+      "status": "active"
     }
   ],
-  "admins": ["JohnDoe"],
-  "blacklist": ["DEF456"]
+  "admins": [],
+  "blacklist": [],
+  "hwid_database": {}
 }
